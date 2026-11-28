@@ -7,9 +7,9 @@
 | 仓库 | 用途 | 维护入口 |
 | --- | --- | --- |
 | [ChenJinFanxxs.github.io](https://github.com/ChenJinFanxxs/ChenJinFanxxs.github.io) | 个人网站的静态发布文件 | 当前仓库 |
-| [chen-personal-os](https://github.com/ChenJinFanxxs/chen-personal-os) | Personal OS 私人工作台，包含理财、英语训练、Skill 收录库 | 仓库 README |
-| [-](https://github.com/ChenJinFanxxs/-) | 小丑鱼个人网站，Next.js 静态导出项目 | README 与 `docs/` |
-| [CCCCde](https://github.com/ChenJinFanxxs/CCCCde) | React + Vite 工具作品集，包含二维码生成组件 | 仓库 README |
+| [personal-os](https://github.com/ChenJinFanxxs/personal-os) | Personal OS 私人工作台，包含理财、英语训练、Skill 收录库 | 仓库 README |
+| [clownfish-website](https://github.com/ChenJinFanxxs/clownfish-website) | 小丑鱼个人网站，Next.js 静态导出项目 | README 与 `docs/` |
+| [tools-portfolio](https://github.com/ChenJinFanxxs/tools-portfolio) | React + Vite 工具作品集，包含二维码生成组件 | 仓库 README |
 
 ## 当前仓库结构
 
@@ -31,8 +31,10 @@
 
 仓库更名时需同时检查部署路径、工作流与外部链接。`ChenJinFanxxs.github.io` 是账号站点仓库，应保留这一命名。
 
+## 游戏项目
+
+[breach-tactics](https://github.com/ChenJinFanxxs/breach-tactics)：《破门而入·像素战术》，20 关、四兵种、路线规划与 A/B/C/D 协同口令。
+
 ## 待整理事项
 
-- `CCCCde` 与 `-` 的名称不便辨认；更名前先检查各自部署路径和工作流。
-- 个人主站的源码工程位置仍需确认，不能将静态发布文件当作完整源码。
-- 《破门而入·像素战术》仍是本地项目，本清单不将其标记为已部署。
+个人主站的源码工程位置仍需确认，不能将静态发布文件当作完整源码。
